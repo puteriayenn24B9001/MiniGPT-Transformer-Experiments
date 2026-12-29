@@ -121,8 +121,11 @@ MiniGPT-Transformer-Experiments/
 │   └── MiniGPT_Transformer_Experiments.ipynb
 │
 ├── figures/
-│   ├── training_loss.png
-│   └── attention_heatmaps.png
+│   ├── Experiment_1_lossCurves_and_generatedSamples.png
+│   ├── Experiment_2_lossCurves_generatedText_comparison.png
+│   ├── Experiment_3_generationTime.png
+│   ├── Experiment_4_attnHeads_within_layer_0.png
+│   └── Experiment_4_attnPatterns_across_transformerLayers.png
 │
 └── requirements.txt
 ```
