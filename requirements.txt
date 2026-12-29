@@ -1,0 +1,5 @@
+# MiniGPT Transformer Experiments - Dependencies
+
+torch
+numpy
+matplotlib
